@@ -4,11 +4,12 @@ Cloud native / DevOps engineer working with Kubernetes, Linux and AWS. Based in 
 
 ## Golden Kubestronaut
 
-I've done the full CNCF certification track.
+Kubestronaut in September 2025, Golden Kubestronaut in December 2025: the full CNCF certification track.
 
 - Kubernetes: CKA, CKAD, CKS, KCNA, KCSA, CNPA
 - CNCF projects: Istio (ICA), Cilium (CCA), GitOps (CGOA), Argo (CAPA), Backstage (CBA), Kyverno (KCA), OpenTelemetry (OTCA), Prometheus (PCA)
-- Linux, IaC and cloud: LFCS, Terraform Associate, AWS Solutions Architect Associate, AWS Developer Associate
+- Linux, IaC and cloud: LFCS, Terraform Associate (004), AWS Solutions Architect Associate, AWS Developer Associate
+- Java: Java Programming Certificate, Massasoit Community College
 
 All of them are on [Credly](https://www.credly.com/users/eliezer-weisman).
 
