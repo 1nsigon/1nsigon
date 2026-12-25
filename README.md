@@ -11,7 +11,7 @@ Kubestronaut in September 2025, Golden Kubestronaut in December 2025: the full C
 - Linux, IaC and cloud: LFCS, Terraform Associate (004), AWS Solutions Architect Associate, AWS Developer Associate
 - Java: Java Programming Certificate, Massasoit Community College
 
-All of them are on [Credly](https://www.credly.com/users/eliezer-weisman).
+The CNCF, AWS and Terraform ones are on [Credly](https://www.credly.com/users/eliezer-weisman).
 
 ## What I'm building
 
