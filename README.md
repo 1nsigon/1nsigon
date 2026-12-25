@@ -1,46 +1,44 @@
-# Hi, I'm Eliezer 👋
+# Hi, I'm Eliezer
 
-**Cloud Native / DevOps Engineer — Kubernetes, Linux, AWS**
-📍 Canton, MA
+Cloud native / DevOps engineer working with Kubernetes, Linux and AWS. Based in Canton, MA.
 
----
+## Golden Kubestronaut
 
-### 🏆 Golden Kubestronaut
+I've done the full CNCF certification track.
 
-I've completed the full CNCF certification track — one of a few hundred people worldwide to do so.
+- Kubernetes: CKA, CKAD, CKS, KCNA, KCSA, CNPA
+- CNCF projects: Istio (ICA), Cilium (CCA), GitOps (CGOA), Argo (CAPA), Backstage (CBA), Kyverno (KCA), OpenTelemetry (OTCA), Prometheus (PCA)
+- Linux, IaC and cloud: LFCS, Terraform Associate, AWS Solutions Architect Associate, AWS Developer Associate
 
-**Kubernetes:** CKA · CKAD · CKS · KCNA · KCSA · CNPA
-**CNCF Projects:** Istio (ICA) · Cilium (CCA) · GitOps (CGOA) · Argo (CAPA) · Backstage (CBA) · Kyverno (KCA) · OpenTelemetry (OTCA) · Prometheus (PCA)
-**Linux, IaC & Cloud:** LFCS · HashiCorp Terraform Associate · AWS Solutions Architect – Associate · AWS Developer – Associate
+All of them are on [Credly](https://www.credly.com/users/eliezer-weisman).
 
-🔗 [Verify all certifications on Credly](https://www.credly.com/users/eliezer-weisman)
+## What I'm building
 
----
+[rke2-secure-gitops](https://github.com/1nsigon/rke2-secure-gitops): three RKE2 clusters on my Mac, with Argo CD
+deploying everything from Git. CI tests, scans and signs the images, Kyverno only lets signed and pinned images in,
+and there's a small Spring Boot app running on top with default-deny networking, HTTPS and monitoring.
 
-### 🛠️ What I work with
+Next up is the same idea on AWS with Terraform and EKS.
 
-**Kubernetes & Cloud Native** — kubeadm, Helm, Kustomize, CRDs & Operators, Istio, Cilium, Argo CD, Gateway API, NetworkPolicies, RBAC, CSI/StorageClasses
+The older public repos here are Java and Spring Boot work from before I moved into cloud native.
 
-**Security** — cluster & system hardening (CIS benchmarks, kube-bench), AppArmor profiles, seccomp, Kyverno & OPA/Gatekeeper admission control, Falco (including custom rule authoring), supply-chain security with Cosign/Sigstore
+## What I work with
 
-**Infrastructure** — Terraform, GitOps, CI/CD, Docker & Podman, Linux administration across Debian/Ubuntu and RHEL/CentOS
+- Languages: Java, Bash, Python (some), YAML, JSON, SQL
+- Linux: Ubuntu/Debian, RHEL/CentOS, systemd, networking, troubleshooting, jq/yq
+- Kubernetes: RKE2, kubeadm, etcd, Helm, Kustomize, CRDs and operators, Gateway API, RBAC, NetworkPolicies,
+  StorageClasses/CSI, PodDisruptionBudgets, topology spread
+- GitOps and CI/CD: Git, Argo CD, GitHub Actions, Dependabot
+- Networking: TCP/IP, DNS, TLS/PKI, CIDRs and subnetting, L4/L7 load balancing, VXLAN, Cilium (eBPF,
+  kube-proxy replacement, Hubble), Istio, Envoy, Nginx, HAProxy, CoreDNS
+- Security: Kyverno, OPA/Gatekeeper, Falco (custom rules), cosign/Sigstore, Trivy, Sealed Secrets, cert-manager,
+  Pod Security Standards, seccomp, AppArmor, CIS benchmarks and kube-bench
+- Observability: Prometheus, Grafana, OpenTelemetry
+- Infrastructure: Terraform, Docker, Podman
+- AWS: EKS, ECS, ECR, EC2, VPC, IAM, KMS, Lambda, EventBridge, CloudWatch, GuardDuty
+- Development: Spring Boot, Spring Cloud, Spring Security, OAuth2/JWT, microservices, Gradle
+- Databases: PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, Redshift
 
-**AWS** — EKS, ECS, ECR, EC2, VPC, IAM, KMS, Lambda, EventBridge, CloudWatch, GuardDuty, and more
-
-**Development** — Java, Spring Boot, Spring Cloud, Spring Security, OAuth2/JWT, microservices architecture
-
-**Databases** — PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, Redshift
-
----
-
-### 📌 About the repositories here
-
-The public repos on this profile are earlier Java and Spring Boot microservices work from before I moved into cloud native engineering. They don't reflect what I'm building now.
-
-I'm currently putting together new cloud-native projects — Kubernetes infrastructure provisioned with Terraform on AWS, deployed via GitOps, with service mesh, policy enforcement, and full observability. Those will land here soon.
-
----
-
-### 📫 Get in touch
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/eliezer-weisman-bb0a63293) · [Credly](https://www.credly.com/users/eliezer-weisman)
